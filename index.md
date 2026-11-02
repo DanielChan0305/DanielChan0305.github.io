@@ -8,7 +8,7 @@ title: Daniel Chan
   <div class="about-text">
     Hi Daniel here, you can also call me iDoItSaNdWiTcH. 
 
-    I'm a yr 1 student currently studying computer science in HKUST and I'm especially keen on the field of data structure and algorithms. 
+    I'm a yr 2 student currently studying computer science in HKUST and I'm especially keen on the field of data structure and algorithms. 
   </div>
   <div class="about-image">
     <img src="/selfie.jpg" alt="Selfie of Daniel" />
@@ -126,6 +126,13 @@ Best5 33/35; Best6 39/42
 %}
 
 <br>
+
+{% include container.html 
+   title="Silver Medal, ICPC Wuhan Regional Contest 2026-27" 
+   year="2026" 
+   info="Bronze Medal at the ICPC Wuhan Regional Contest 2026-27, representing HKUST." 
+   highlight=true
+%}
 
 {% include container.html 
    title="Bronze Medal, ICPC Hong Kong Regional Contest 2025-26" 
