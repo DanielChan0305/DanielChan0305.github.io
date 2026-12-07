@@ -1,0 +1,220 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% glyphtounicode.tex is no longer shipped with the template; \pdfgentounicode=1 below
+% already provides the ATS-critical unicode mapping.
+% \input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textwidth}{1in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Daniel Chan} \\ \vspace{1pt}
+    \small +852 6295 6073 $|$ \href{mailto:chanhoyin0305@gmail.com}{\underline{chanhoyin0305@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/ho-yin-chan-31560a393/}{\underline{linkedin.com/in/ho-yin-chan}} $|$
+    \href{https://github.com/danielchan0305}{\underline{github.com/danielchan0305}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Second-year Computer Science undergraduate at HKUST (CGA 4.195/4.3). Competitive programmer (ICPC Silver, HKOI Gold) and builder of AI applications (1st Runner-up, Hack the East 2026).
+    }}
+  \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Hong Kong University of Science and Technology}{Hong Kong}
+      {Bachelor of Engineering in Computer Science}{Sep. 2025 -- Jun. 2029 (Expected)}
+      \resumeItemListStart
+        \resumeItem{CGA 4.195/4.3}
+        \resumeItem{Hong Kong Jockey Club Chairman's Scholarship (full tuition, allowances, overseas learning subsidies)}
+        \resumeItem{HKUST Full Scholarship (full tuition)}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Sing Yin Secondary School}{Hong Kong}
+      {HKDSE}{Sep. 2019 -- Jul. 2025}
+      \resumeItemListStart
+        \resumeItem{Best 5: 33/35; Best 6: 39/42; 5** in Mathematics, Physics, and ICT}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Incoming Software Engineering Intern (Core Technology)}{Jun. 2027 -- Aug. 2027}
+      {Nex}{Hong Kong}
+      \resumeItemListStart
+        \resumeItem{Joining the Core Technology team to build real-time software for motion tracking, camera/audio pipelines, on-device ML inference, and performance/testing tooling powering Nex Playground}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Researcher}{Jun. 2026 -- Present}
+      {HKUST, supervised by Prof.\ Raymond Chi Wing Wong}{Hong Kong}
+      \resumeItemListStart
+        \resumeItem{Working on Efficient Preference Learning via Pairwise Comparisons -- investigating how historical user data accelerates the estimation of individual utility vectors in high-dimensional spaces}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Undergraduate Teaching Assistant, COMP1023 (Python Programming)}{Jun. 2026 -- Present}
+      {Hong Kong University of Science and Technology}{Hong Kong}
+      \resumeItemListStart
+        \resumeItem{Prepare slides, deliver tutorial lessons, and create lab and programming assignments for Introduction to Python Programming}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Competitive Programming \& DSE Tutor}{2025 -- Present}
+      {}{}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{ANGELA} $|$ \emph{Agentic AI, 3D, Anti-Money Laundering}}{}
+          \resumeItemListStart
+            \resumeItem{3D and agentic AI-powered anti-money laundering platform, built at Hack the East -- Hong Kong's largest inter-university hackathon}
+            \resumeItem{1st Runner-up among all 271 teams and winner of the Ingram Micro $\times$ AWS Agentic AI Track Award}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------AWARDS-----------
+\section{Awards}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Silver Medal, ICPC Wuhan Regional Contest}{2026}
+      {Representing HKUST}{}
+    \resumeSubheading
+      {Bronze Medal, ICPC Hong Kong Regional Contest}{2025}
+      {Representing HKUST}{}
+    \resumeSubheading
+      {Gold Medal, Hong Kong Olympiad in Informatics, Senior Division}{2025, 2024}
+      {Representing Sing Yin Secondary School}{}
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Cantonese (native), English (fluent), Mandarin (fluent)} \\
+     \textbf{Programming Languages}{: Python, C++} \\
+     \textbf{Developer Tools}{: Git, GitHub, GitHub Actions, Docker (basics), Linux \& bash, GitHub Pages, \LaTeX} \\
+     \textbf{Databases}{: SQL, PostgreSQL, SQLite} \\
+     \textbf{APIs}{: REST APIs, Insomnia} \\
+     \textbf{Areas}{: Algorithms \& Data Structures, Competitive Programming}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

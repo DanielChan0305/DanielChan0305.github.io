@@ -9,6 +9,9 @@ title: Daniel Chan
     Hi Daniel here, you can also call me iDoItSaNdWiTcH. 
 
     I'm a yr 2 student currently studying computer science in HKUST and I'm especially keen on the field of data structure and algorithms. 
+
+    <br><br>
+    <a href="/cv/daniel_chan_resume_v2.pdf" target="_blank" rel="noopener noreferrer">View my CV (PDF)</a>
   </div>
   <div class="about-image">
     <img src="/selfie.jpg" alt="Selfie of Daniel" />
@@ -49,15 +52,6 @@ Bachelor of Engineering in Computer Science
    {% include course.html code="MATH1013" name="Calculus I" grade="A" semester="Fall 2025-26" %}
 
    {% include course.html code="MATH1014" name="Calculus II" grade="A" semester="Spring 2025-26" %}
-
-   <br>
-
-   {% include container.html 
-      title="Dean's List, Fall 2025-26" 
-      year="2026" 
-      info="Dean's List recognition at HKUST for outstanding academic performance in the Fall 2025-26 term." 
-      highlight=true
-   %}
 
    </details>
 </div>
@@ -130,13 +124,13 @@ Best5 33/35; Best6 39/42
 {% include container.html 
    title="Silver Medal, ICPC Wuhan Regional Contest 2026-27" 
    year="2026" 
-   info="Bronze Medal at the ICPC Wuhan Regional Contest 2026-27, representing HKUST." 
+   info="Silver Medal at the ICPC Wuhan Regional Contest 2026-27, representing HKUST." 
    highlight=true
 %}
 
 {% include container.html 
    title="Bronze Medal, ICPC Hong Kong Regional Contest 2025-26" 
-   year="2026" 
+   year="2025" 
    info="Bronze Medal at the ICPC Hong Kong Regional Contest 2025-26, representing HKUST." 
    highlight=true
 %}
@@ -154,6 +148,16 @@ Best5 33/35; Best6 39/42
    title="Gold Medal, Hong Kong Olympiad in Informatics, Senior Division" 
    year="2024" 
    info="Gold Medal in the Hong Kong Olympiad in Informatics Senior Division, representing Sing Yin Secondary School." 
+%}
+
+<br>
+
+### Work Experience
+{% include container.html 
+   title="Incoming Software Engineering Intern (Core Technology), Nex" 
+   year="Jun 2027 – Aug 2027" 
+   info="Joining Nex's Core Technology team in Hong Kong to work on real-time software and tooling powering Nex Playground's computer-vision motion engine—spanning camera/audio and ML inference pipelines, performance profiling, and developer/testing workflows." 
+   highlight=true
 %}
 
 <br>
@@ -178,7 +182,7 @@ I'm currently working on **Efficient Preference Learning via Pairwise Comparison
 
 ### Teaching Experiences
 
-I'm an undergraduate teaching assistant for the course COMP1023 - Introduction to Python Programming. My main duties includes the preparation of the slides and deliver the lessons during tutorial sessions, creating labs assignments as well as programming assignments. 
+I'm an undergraduate teaching assistant for COMP1023 - Introduction to Python Programming. My main duties include preparing slides, delivering tutorial lessons, and creating lab and programming assignments. 
 
 I taught secondary school students programming languages like Python and C++. Training them to participate in competitive programming competitions such as HKOI and CCC. Topics that I have taught covers algorithms and data structures such as binary search, partial sums, segment trees, graphs, and network flows, mathematical topics like modular arithmetics, matrices, combinatorics and probabilities.
 

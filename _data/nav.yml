@@ -7,6 +7,9 @@
 - name: Awards
   link: /#awards
 
+- name: Work Experience
+  link: /#work-experience
+
 - name: Research Experiences
   link: /#research-experiences
 
@@ -18,3 +21,7 @@
 
 - name: Posts
   link: /posts
+
+- name: CV
+  link: /cv/daniel_chan_resume_v2.pdf
+  new_tab: true
