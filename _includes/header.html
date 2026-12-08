@@ -1,9 +1,10 @@
 <div class="header">
-    <h1>{{ site.name }}</h1>
-    <br>
-    <h5><i>{{ site.description }}</i></h5>
-    
-    <br>
+    <div class="header-top">
+        <div>
+            <h1><a href="/" class="header-title">{{ site.name }}</a></h1>
+            <p class="header-subtitle">{{ site.description }}</p>
+        </div>
+        <a class="header-email" href="mailto:chanhoyin0305@gmail.com">chanhoyin0305@gmail.com</a>
+    </div>
     {% include nav.html %}
-    <hr>
 </div>

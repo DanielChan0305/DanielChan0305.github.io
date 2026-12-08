@@ -1,5 +1,5 @@
-<nav>
+<nav class="site-nav">
     {% for item in site.data.nav %}
-    <a href="{{ item.link }}"{% if item.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.name }}</a>
+    <a href="{{ item.link }}"{% if item.accent %} class="nav-accent"{% endif %}{% if item.new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.name }}</a>
     {% endfor %}
 </nav>

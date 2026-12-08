@@ -1,20 +1,24 @@
 // =====================
 // Site Color Variables
 // =====================
-// Edit these to change the entire site's color scheme.
 
 // Background
 $color-bg:          #282f3a;
 
 // Text
-$color-text:        #c5ccce;
+$color-text:        #d6dcde;
+$color-muted:       #9aa5b1;
 $color-heading:     #ffbb97;
 
 // Accent
 $color-accent:      #fff197;
 
-// Links / Secondary
-$color-link:        #7e92a2;
+// Links
+$color-link:        #9bb4c9;
 
 // Borders
 $color-border:      rgba(255, 255, 255, 0.12);
+
+// Typography
+$font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+$font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;

@@ -1,18 +1,15 @@
 @charset "utf-8";
 
-.wrapper-main, .wrapper-header, .wrapper-footer {
+.site-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
   width: 100%;
+  max-width: 680px;
   margin: 0 auto;
-  max-width: 700px;
+  padding: 2.75rem 1.5rem 2.25rem;
 }
 
-/* Sticky Footer */
-.wrapper {
-  min-height: calc(100vh - 40px);
+.wrapper-main {
+  flex: 1;
 }
-
-.wrapper-footer {
-  height: 40px
-}
-/* End Sticky Footer */
-

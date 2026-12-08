@@ -1,12 +1,9 @@
-<div class="container-item
-            {% if include.highlight %} 
-              container-item--highlight
-            {% endif %}">
-  <div class="container-header">
-    <span class="container-title">{{ include.title }}</span>
-    <span class="container-year">{{ include.year }}</span>
+<div class="entry-item">
+  <div class="entry-header">
+    <span class="entry-title">{{ include.title }}</span>
+    {% if include.year %}<span class="entry-meta">{{ include.year }}</span>{% endif %}
   </div>
   {% if include.info %}
-  <div class="container-info">{{ include.info }}</div>
+  <p class="entry-info">{{ include.info }}</p>
   {% endif %}
 </div>

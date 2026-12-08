@@ -1,10 +1,11 @@
 <div class="course-item">
-  <div class="course-header">
+  <span class="course-left">
     <span class="course-code">{{ include.code }}</span>
     <span class="course-name">{{ include.name }}</span>
-  </div>
-  <div class="course-details">
+  </span>
+  <span class="course-right">
     <span class="course-semester">{{ include.semester }}</span>
-    <span class="course-grade">{{ include.grade }}</span>
-  </div>
+    <span class="course-separator">&middot;</span>
+    <strong class="course-grade">{{ include.grade }}</strong>
+  </span>
 </div>

@@ -42,10 +42,10 @@
 \renewcommand{\footrulewidth}{0pt}
 
 % Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
 \addtolength{\topmargin}{-.6in}
-\addtolength{\textwidth}{1in}
+\addtolength{\textwidth}{1.2in}
 \addtolength{\textheight}{1.2in}
 
 \urlstyle{same}
@@ -56,7 +56,7 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-6pt}\scshape\raggedright\large
+  \vspace{-5pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 % Ensure that generate pdf is machine readable/ATS parsable
@@ -96,9 +96,9 @@
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, parsep=0pt, topsep=3pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, parsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
@@ -117,7 +117,7 @@
 
 %-----------SUMMARY-----------
 \section{Summary}
-  \begin{itemize}[leftmargin=0.15in, label={}]
+  \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt, partopsep=0pt]
     \small{\item{
      Second-year Computer Science undergraduate at HKUST (CGA 4.195/4.3). Competitive programmer (ICPC Silver, HKOI Gold) and builder of AI applications (1st Runner-up, Hack the East 2026).
     }}
@@ -180,7 +180,12 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{ANGELA} $|$ \emph{Agentic AI, 3D, Anti-Money Laundering}}{}
+          {\textbf{Lumi} $|$ \emph{Hardware, macOS, Android}}{2026}
+          \resumeItemListStart
+            \resumeItem{Privacy-first focus system pairing a desk unit (camera, mic array, speaker, shutter) with macOS/Android apps to detect task drift and trigger tiered nudges, spoken reminders, or reversible actions}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{ANGELA} $|$ \emph{Agentic AI, 3D, Anti-Money Laundering}}{2026}
           \resumeItemListStart
             \resumeItem{3D and agentic AI-powered anti-money laundering platform, built at Hack the East -- Hong Kong's largest inter-university hackathon}
             \resumeItem{1st Runner-up among all 271 teams and winner of the Ingram Micro $\times$ AWS Agentic AI Track Award}
@@ -205,7 +210,7 @@
 
 %-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
+ \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt, partopsep=0pt]
     \small{\item{
      \textbf{Languages}{: Cantonese (native), English (fluent), Mandarin (fluent)} \\
      \textbf{Programming Languages}{: Python, C++} \\

@@ -1,35 +1,54 @@
-.container-item {
-  padding: 8px 12px;
-  margin: 4px 0;
-  border-left: 3px solid;
-  background-color: rgba(255, 255, 255, 0.03);
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.entry-list--compact {
+  gap: 0.65rem;
+}
+
+.entry-item {
   font-size: 0.9rem;
 }
 
-.container-item--highlight {
-  border-left-color: $color-accent;
-}
-
-.container-header {
+.entry-header {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
+  gap: 1rem;
 }
 
-.container-title {
-  color: $color-text;
-  font-weight: bold;
+.entry-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #f3f6f8;
 }
 
-.container-year {
-  color: $color-link;
+.entry-meta {
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  color: $color-muted;
   white-space: nowrap;
-  font-size: 0.85rem;
+  flex-shrink: 0;
 }
 
-.container-info {
+.entry-info {
+  margin-top: 0.25rem;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: $color-muted;
+}
+
+.entry-list--compact .entry-title {
+  font-size: 0.88rem;
+  font-weight: 400;
   color: $color-text;
-  font-size: 0.85rem;
-  margin-top: 4px;
-  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .entry-header {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
 }

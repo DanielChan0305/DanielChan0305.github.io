@@ -1,115 +1,159 @@
-/* Style inspiration and settings adapted from https://github.com/jgthms/web-design-in-4-minutes*/
-
-/* Base */
 html {
-  font-size: 14px;
+  font-size: 15px;
+  scroll-behavior: smooth;
 }
-
-/* 01 Font family */
 
 body {
-  font-family: "Courier New", "Helvetica", sans-serif;
-}
-
-/* 03 Spacing */
-
-
-.padded {
-  padding-top: 30px;
-  padding-bottom: 30px;
-  line-height: 30px;
+  font-family: $font-sans;
+  color: $color-text;
+  background-color: $color-bg;
+  line-height: 1.65;
 }
 
 .main-content {
-  padding-top: 30px;
-  padding-bottom: 30px;
-  line-height: 30px;
+  padding: 2.25rem 0 2.75rem;
 }
 
-div.main-content h2 {
-  padding-top: 15px;
-  padding-bottom: 5px;
+/* Section Headings */
+.main-content h2 {
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $color-heading;
+  border-bottom: 1px solid $color-border;
+  padding-bottom: 0.5rem;
+  margin-top: 2.75rem;
+  margin-bottom: 1.25rem;
 }
 
-header h1, h5 {
-  display: inline;
+.main-content h2:first-child {
+  margin-top: 0;
 }
 
-/* 04 Color and contrast */
+.main-content h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f3f6f8;
+}
 
-body {
-  padding-left: 2rem;
-  padding-right: 2rem;
+.main-content p {
+  font-size: 0.9rem;
+  color: $color-muted;
+}
+
+.main-content strong {
   color: $color-text;
-  background-color: $color-bg;
+  font-weight: 600;
 }
 
-/* 08 About section with image */
+.main-content em {
+  color: $color-text;
+}
 
+a {
+  color: $color-link;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: $color-heading;
+  text-decoration: underline;
+}
+
+code {
+  font-family: $font-mono;
+  font-size: 0.85em;
+  padding: 1px 4px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+}
+
+/* About / Hero split */
 .about-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 165px;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.about-text p + p {
+  margin-top: 0.75rem;
+}
+
+.about-text p {
+  font-size: 0.95rem;
+  color: $color-muted;
+}
+
+.about-links {
   display: flex;
-  gap: 2rem;
-  align-items: flex-start;
-}
-
-.about-text {
-  flex: 1;
-}
-
-.about-image {
-  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 0.9rem;
+  font-family: $font-mono;
+  font-size: 0.8rem;
 }
 
 .about-image img {
-  width: 20rem;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid $color-border;
 }
 
-@media (max-width: 720px) {
+.mono {
+  font-family: $font-mono;
+  font-size: 0.85em;
+  color: $color-text;
+}
+
+/* Details toggle for coursework */
+.course-toggle {
+  margin-top: 0.5rem;
+}
+
+.course-toggle summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  color: $color-link;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+}
+
+.course-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+.course-toggle summary:hover {
+  color: $color-heading;
+  text-decoration: underline;
+}
+
+.course-list {
+  margin-top: 0.75rem;
+  padding-left: 1rem;
+  border-left: 1px solid $color-border;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+@media (max-width: 640px) {
   .about-wrapper {
-    flex-direction: column;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 
   .about-image {
     order: -1;
+    width: 160px;
   }
-
-  .about-image img {
-    width: 20rem;
-  }
-}
-
-h1, h2, h3 {
-  color: $color-heading;
-}
-
-strong{
-  color: $color-accent;
-}
-
-header h5 {
-  font-weight: lighter;
-}
-
-/* 05 Balance */
-
-code {
-  padding: 2px 4px;
-  vertical-align: text-bottom;
-}
-
-/* 06 Primary color */
-
-a {
-  color: $color-link;
-}
-
-/* 07 Secondary colors */
-
-h1,
-h2,
-strong {
-  font-weight: 2000;
 }

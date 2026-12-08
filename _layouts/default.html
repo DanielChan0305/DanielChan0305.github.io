@@ -6,21 +6,21 @@
 </head>
 
 <body>
-    <div class="wrapper">
+    <div class="site-container">
         <header class="wrapper-header">
             {% include header.html %}
         </header>
 
         <main class="wrapper-main">
             <div class="main-content">
-            {{ content }}
+                {{ content }}
             </div>
         </main>
-    </div>
 
-    <footer class="wrapper-footer">
-        {% include footer.html %}
-    </footer>
-    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+        <footer class="wrapper-footer">
+            {% include footer.html %}
+        </footer>
+    </div>
+    <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

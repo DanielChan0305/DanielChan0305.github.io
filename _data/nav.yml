@@ -1,27 +1,16 @@
 - name: About
   link: /#about
+- name: Experience
+  link: /#experience
+- name: Projects
+  link: /#projects
 - name: Education
   link: /#education
 - name: Scholarships
   link: /#scholarships
 - name: Awards
   link: /#awards
-
-- name: Work Experience
-  link: /#work-experience
-
-- name: Research Experiences
-  link: /#research-experiences
-
-- name: Teaching Experiences
-  link: /#teaching-experiences
-
-- name: Contact
-  link: /#contact
-
-- name: Posts
-  link: /posts
-
-- name: CV
+- name: CV ↗
   link: /cv/daniel_chan_resume_v2.pdf
   new_tab: true
+  accent: true
