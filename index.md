@@ -74,11 +74,15 @@ title: Daniel Chan
       <span class="entry-title">Hong Kong University of Science and Technology</span>
       <span class="entry-meta">2025 – 2029</span>
     </div>
-    <p class="entry-info">BEng in Computer Science · <span class="mono">CGA 4.195</span> (as of June 2026)</p>
+    <p class="entry-info">BEng in Computer Science · <span class="mono">CGA 4.224</span> (as of December 2026)</p>
 
     <details class="course-toggle">
-      <summary>▸ Year 1 Courses (10)</summary>
+      <summary>▸ Courses (14)</summary>
       <div class="course-list">
+        {% include course.html code="COMP5713" name="Computational Geometry" grade="A+" semester="Fall 26–27" %}
+        {% include course.html code="COMP2012" name="Object-Oriented Programming and Data Structures" grade="A+" semester="Fall 26–27" %}
+        {% include course.html code="MATH2411" name="Applied Statistics" grade="A+" semester="Fall 26–27" %}
+        {% include course.html code="MATH2111" name="Matrix Algebra and Applications" grade="A+" semester="Fall 26–27" %}
         {% include course.html code="COMP3711H" name="Honors Algorithm Design" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP3511" name="Operating Systems" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP2711H" name="Honors Discrete Mathematical Tools for Computer Science" grade="A+" semester="Fall 25–26" %}
