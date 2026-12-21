@@ -80,17 +80,17 @@ title: Daniel Chan
       <summary>▸ Courses (14)</summary>
       <div class="course-list">
         {% include course.html code="COMP5713" name="Computational Geometry" grade="A+" semester="Fall 26–27" %}
-        {% include course.html code="COMP2012" name="Object-Oriented Programming and Data Structures" grade="A+" semester="Fall 26–27" %}
-        {% include course.html code="MATH2411" name="Applied Statistics" grade="A+" semester="Fall 26–27" %}
-        {% include course.html code="MATH2111" name="Matrix Algebra and Applications" grade="A+" semester="Fall 26–27" %}
         {% include course.html code="COMP3711H" name="Honors Algorithm Design" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP3511" name="Operating Systems" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP2711H" name="Honors Discrete Mathematical Tools for Computer Science" grade="A+" semester="Fall 25–26" %}
+        {% include course.html code="COMP2611" name="Computer Organization" grade="A" semester="Fall 25–26" %}
         {% include course.html code="COMP2211" name="Introduction to AI" grade="A+" semester="Spring 25–26" %}
+        {% include course.html code="COMP2012" name="Object-Oriented Programming and Data Structures" grade="A+" semester="Fall 26–27" %}
         {% include course.html code="COMP2011" name="Programming with C++" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP1942" name="Explore & Visualize Data" grade="A+" semester="Spring 25–26" %}
         {% include course.html code="COMP1023" name="Introduction to Python Programming" grade="A+" semester="Fall 25–26" %}
-        {% include course.html code="COMP2611" name="Computer Organization" grade="A" semester="Fall 25–26" %}
+        {% include course.html code="MATH2411" name="Applied Statistics" grade="A+" semester="Fall 26–27" %}
+        {% include course.html code="MATH2111" name="Matrix Algebra and Applications" grade="A+" semester="Fall 26–27" %}
         {% include course.html code="MATH1014" name="Calculus II" grade="A" semester="Spring 25–26" %}
         {% include course.html code="MATH1013" name="Calculus I" grade="A" semester="Fall 25–26" %}
       </div>
